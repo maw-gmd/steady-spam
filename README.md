@@ -28,4 +28,4 @@ Geometry Dash 2.2091 and Geode 6.1.0 or newer
 Don't submit completions made with this mod as legit.
 
 ## Status
-Was just made. Literally.
+Bug Fixes Added.
